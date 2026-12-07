@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.jo.imagepdf'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.jo.imagepdf"
+        minSdk 29
+        targetSdk 34
+        // 빌드 번호는 GitHub Actions 실행 번호로 자동 증가 (앱 화면에 표시됨)
+        versionCode Integer.parseInt(project.findProperty('buildNumber')?.toString() ?: '1')
+        versionName "0.1.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
